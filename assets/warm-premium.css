@@ -1172,7 +1172,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
   .hero-slide, .showcase-crest, .brand img { transition: none; }
 }
 
-/* Echte Vereinsbilder geben dem Aufmacher die Fasnetsenergie, die ein Verein braucht. */
+/* Echte Vereinsbilder geben dem Aufmacher die Fasnachtsenergie, die ein Verein braucht. */
 .hero-slide { color: #FFFDFC; }
 .hero-slide::before { z-index: 2; opacity: .18; }
 .hero-slide::after {

@@ -17,7 +17,7 @@ window.KGL_CONTENT = {
   featuredSlides: [
     {
       category: "Verein",
-      title: "Fasnet braucht\nviele Hände.",
+      title: "Fasnacht braucht\nviele Hände.",
       linkLabel: "Alle Gruppen entdecken",
       link: "#/gruppen",
       image: "assets/images/hero/vereinsgemeinschaft-gesamtverein.png",
@@ -46,7 +46,7 @@ window.KGL_CONTENT = {
 
   heroSignature: {
     association: "KG Lachatrapper Dornstadt 1972 e.V.",
-    claim: "Fasnet, die Menschen bewegt."
+    claim: "Fasnacht, die Menschen bewegt."
   },
 
   /* Gruppen: Hier werden Alter, Training, Teams, Texte und Bilder gepflegt. */
@@ -55,7 +55,7 @@ window.KGL_CONTENT = {
       age: "3–5 Jahre",
       intro: "Spielerisch starten die Tanzmäuse in Musik, Bewegung und das Miteinander bei den Lachatrappern.",
       story: "Die Tanzmäuse sind eine lebensfrohe Gruppe für Kinder, die gerne tanzen, Musik mögen und gemeinsam viel Spaß haben. Schnuppern ist für alle Kinder herzlich willkommen.",
-      snapshot: "Der spielerische Einstieg in Musik, Bewegung und das Miteinander macht Lust auf die ersten eigenen Fasnetsmomente.",
+      snapshot: "Der spielerische Einstieg in Musik, Bewegung und das Miteinander macht Lust auf die ersten eigenen Fasnachtsmomente.",
       training: "Di 15:00 - 16:30",
       trainers: "Sabrina Arnold\nLiridona Burghardt",
       support: "Anna Metzler\nAnja Weber",
@@ -116,8 +116,8 @@ window.KGL_CONTENT = {
     maskengruppe: {
       age: "Kinder, Jugendliche & Erwachsene",
       intro: "Die Maskengruppe macht den Dornstadter Lachatrapper als derben Alb-Bauern sichtbar und lebendig.",
-      story: "Die Maskengruppe bringt Menschen aller Generationen zusammen. Gemeinsam besucht sie Umzüge, Brauchtumsabende und Prunksitzungen befreundeter Vereine – und pflegt die Lachatrapper-Tradition weit über die eigentliche Fasnetszeit hinaus.",
-      snapshot: "Ob jung oder alt: Gemeinsam unterwegs zu sein, neue Kontakte zu knüpfen und die Fasnet zu leben, steht hier im Mittelpunkt.",
+      story: "Die Maskengruppe bringt Menschen aller Generationen zusammen. Gemeinsam besucht sie Umzüge, Brauchtumsabende und Prunksitzungen befreundeter Vereine – und pflegt die Lachatrapper-Tradition weit über die eigentliche Fasnachtszeit hinaus.",
+      snapshot: "Ob jung oder alt: Gemeinsam unterwegs zu sein, neue Kontakte zu knüpfen und die Fasnacht zu leben, steht hier im Mittelpunkt.",
       training: "Umzüge, Brauchtumsabende & Ausfahrten",
       contactLabel: "Maskenmeister",
       contact: "Paul Saier",
@@ -126,7 +126,7 @@ window.KGL_CONTENT = {
     },
     "elferrat-senat": {
       age: "Erwachsene",
-      intro: "Elferrat und Senat prägen das närrische Geschehen, gestalten Veranstaltungen und tragen die Fasnet im Verein mit.",
+      intro: "Elferrat und Senat prägen das närrische Geschehen, gestalten Veranstaltungen und tragen die Fasnacht im Verein mit.",
       story: "Der Elferrat präsentiert die Lachatrapper bei den Veranstaltungen, unterstützt den Verein bei allen anfallenden Aufgaben und sorgt mit viel Humor für die besondere Stimmung der fünften Jahreszeit.",
       snapshot: "Zum engagierten Team gehören auch Senatorinnen und Senatoren, die sich nach langjährigem Einsatz weiterhin einbringen. Viele übernehmen zusätzlich Aufgaben im Komitee oder in der Betreuung der Garden.",
       training: "Vereinsaufgaben & Veranstaltungen",
